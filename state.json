@@ -750,8 +750,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-11-29-7",
-  "last_run": 1795918554.1289892,
+  "digest_slot": "2026-11-29-16",
+  "last_run": 1795948741.9048038,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -3642,14 +3642,6 @@
   }
  },
  "notifications": {
-  "29792317": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "29828309": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "29829496": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3721,6 +3713,14 @@
   "30058591": {
    "name": "Overdue: Practical 4 - To Manipulate data in the existing tables.",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482410&action=view"
+  },
+  "30070887": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "30084276": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
   }
  },
  "quizzes": {
