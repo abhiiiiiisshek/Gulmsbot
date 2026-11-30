@@ -603,14 +603,6 @@
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=478091"
   },
-  "154625": {
-   "course": "Digital Computer Organization",
-   "due": 1795890600,
-   "instance": 478565,
-   "name": "Assignment_dco is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=478565"
-  },
   "155548": {
    "course": "Programming with Python",
    "due": 1796149800,
@@ -714,44 +706,12 @@
    "name": "Student Medical Document Submission is due",
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482314"
-  },
-  "157899": {
-   "course": "Database Management System",
-   "due": 1795890600,
-   "instance": 482391,
-   "name": "Practical 1 - Introduction to data types in oracle. is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482391"
-  },
-  "157908": {
-   "course": "Database Management System",
-   "due": 1795890600,
-   "instance": 482399,
-   "name": "Practical 2 - Creating Entity - Relationship Diagram using case tools. is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482399"
-  },
-  "157911": {
-   "course": "Database Management System",
-   "due": 1795890600,
-   "instance": 482402,
-   "name": "Practical 3 - To implement Create, insert and Basic SQL SELECT statements. is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482402"
-  },
-  "157914": {
-   "course": "Database Management System",
-   "due": 1795890600,
-   "instance": 482410,
-   "name": "Practical 4 - To Manipulate data in the existing tables. is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482410"
   }
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-11-29-16",
-  "last_run": 1795980293.7613375,
+  "digest_slot": "2026-11-30-7",
+  "last_run": 1796004016.6033375,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -971,7 +931,19 @@
    "33624": [
     72
    ],
+   "33625": [
+    72
+   ],
+   "33628": [
+    72
+   ],
+   "33629": [
+    72
+   ],
    "33630": [
+    72
+   ],
+   "33631": [
     72
    ],
    "33891": [
@@ -1003,7 +975,7 @@
     72
    ]
   },
-  "plan_date": "2026-11-29",
+  "plan_date": "2026-11-30",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -1052,7 +1024,9 @@
     "closing"
    ],
    "38994": [],
-   "39592": [],
+   "39592": [
+    "closing"
+   ],
    "39648": [
     "open"
    ],
@@ -3642,18 +3616,6 @@
   }
  },
  "notifications": {
-  "29829496": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "29874694": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "29903829": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "29911684": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3721,6 +3683,18 @@
   "30084276": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
+  },
+  "30089511": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "30111012": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "30121938": {
+   "name": "Overdue: Student Medical Document Submission",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429193&action=view"
   }
  },
  "quizzes": {
