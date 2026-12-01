@@ -701,7 +701,7 @@
  "grades": {},
  "meta": {
   "digest_slot": "2026-12-01-8",
-  "last_run": 1796092459.4985504,
+  "last_run": 1796160675.6716244,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -1027,7 +1027,10 @@
    "39697": [
     "open",
     "closing"
-   ]
+   ],
+   "40394": [],
+   "40396": [],
+   "40560": []
   },
   "report_week": "2026-47"
  },
@@ -3896,6 +3899,30 @@
    "name": "IA for Debarred Students",
    "open": 1795870800,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482343"
+  },
+  "40394": {
+   "close": 0,
+   "course": "English Proficiency and Aptitude Building",
+   "limit": 0,
+   "name": "Test 1",
+   "open": 0,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485413"
+  },
+  "40396": {
+   "close": 1798461000,
+   "course": "English Proficiency and Aptitude Building",
+   "limit": 5400,
+   "name": "INTERNAL ASSESSMENT_MCA",
+   "open": 1795841400,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485418"
+  },
+  "40560": {
+   "close": 1796209680,
+   "course": "Introduction to Information Technology",
+   "limit": 0,
+   "name": "IA- 2 Section-1",
+   "open": 1796184480,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
   }
  },
  "subs": {
