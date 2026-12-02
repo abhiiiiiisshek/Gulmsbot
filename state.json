@@ -701,7 +701,7 @@
  "grades": {},
  "meta": {
   "digest_slot": "2026-12-01-8",
-  "last_run": 1796160675.6716244,
+  "last_run": 1796232904.360733,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -1030,7 +1030,9 @@
    ],
    "40394": [],
    "40396": [],
-   "40560": []
+   "40560": [],
+   "40665": [],
+   "40892": []
   },
   "report_week": "2026-47"
  },
@@ -3821,11 +3823,11 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=467881"
   },
   "37630": {
-   "close": 1793950200,
+   "close": 1796283000,
    "course": "English Proficiency and Aptitude Building",
    "limit": 3000,
    "name": "IA - 1",
-   "open": 1793863800,
+   "open": 1796110200,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=470857"
   },
   "37702": {
@@ -3923,6 +3925,22 @@
    "name": "IA- 2 Section-1",
    "open": 1796184480,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
+  },
+  "40665": {
+   "close": 0,
+   "course": "English Proficiency and Aptitude Building",
+   "limit": 0,
+   "name": "Debarred (O1PA102L) ETE (Verbal)",
+   "open": 0,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=486431"
+  },
+  "40892": {
+   "close": 1796730480,
+   "course": "Digital Computer Organization",
+   "limit": 0,
+   "name": "IA 1",
+   "open": 1796212080,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
   }
  },
  "subs": {
