@@ -701,14 +701,10 @@
  "grades": {},
  "meta": {
   "digest_slot": "2026-12-01-8",
-  "last_run": 1796232904.360733,
+  "last_run": 1796326794.8133218,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
-   "27408": [
-    24,
-    72
-   ],
    "29791": [
     6,
     24,
@@ -940,14 +936,6 @@
    "33631": [
     72
    ],
-   "33891": [
-    24,
-    72
-   ],
-   "33955": [
-    24,
-    72
-   ],
    "33964": [
     6,
     24,
@@ -1000,10 +988,6 @@
     "closing",
     "open"
    ],
-   "37630": [
-    "open",
-    "closing"
-   ],
    "37702": [],
    "38008": [
     "closing"
@@ -1031,8 +1015,9 @@
    "40394": [],
    "40396": [],
    "40560": [],
-   "40665": [],
-   "40892": []
+   "40892": [],
+   "41028": [],
+   "41136": []
   },
   "report_week": "2026-47"
  },
@@ -3822,14 +3807,6 @@
    "open": 1792221900,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=467881"
   },
-  "37630": {
-   "close": 1796283000,
-   "course": "English Proficiency and Aptitude Building",
-   "limit": 3000,
-   "name": "IA - 1",
-   "open": 1796110200,
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=470857"
-  },
   "37702": {
    "close": 0,
    "course": "English Proficiency and Aptitude Building",
@@ -3855,7 +3832,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=473142"
   },
   "38218": {
-   "close": 1795338780,
+   "close": 1796375580,
    "course": "Computational Mathematics and Statistics",
    "limit": 1200,
    "name": "IA_Quiz",
@@ -3887,11 +3864,11 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=481998"
   },
   "39648": {
-   "close": 1795869000,
+   "close": 1796560200,
    "course": "English Proficiency and Aptitude Building",
    "limit": 4800,
    "name": "INTERNAL ASSESSMENT MCA QUANT",
-   "open": 1795841400,
+   "open": 1796282400,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482139"
   },
   "39697": {
@@ -3926,14 +3903,6 @@
    "open": 1796184480,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
   },
-  "40665": {
-   "close": 0,
-   "course": "English Proficiency and Aptitude Building",
-   "limit": 0,
-   "name": "Debarred (O1PA102L) ETE (Verbal)",
-   "open": 0,
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=486431"
-  },
   "40892": {
    "close": 1796730480,
    "course": "Digital Computer Organization",
@@ -3941,6 +3910,22 @@
    "name": "IA 1",
    "open": 1796212080,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
+  },
+  "41028": {
+   "close": 1796717460,
+   "course": "Digital Computer Organization",
+   "limit": 0,
+   "name": "IA 2",
+   "open": 1796285460,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488371"
+  },
+  "41136": {
+   "close": 1796754540,
+   "course": "Computational Mathematics and Statistics",
+   "limit": 0,
+   "name": "IA-2 (For Regular Students Only)",
+   "open": 0,
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488729"
   }
  },
  "subs": {
