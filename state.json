@@ -22,13 +22,6 @@
    "name": "Assignment: Lab Cancellation : Section 7 P1 Group",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=428580"
   },
-  "27408": {
-   "cmid": 429193,
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "due": 1795977000,
-   "name": "Student Medical Document Submission",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429193"
-  },
   "27548": {
    "cmid": 431771,
    "course": "Programming with Python",
@@ -533,20 +526,6 @@
    "name": "LAB 14(P2)",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480914"
   },
-  "33891": {
-   "cmid": 481981,
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "due": 1795977000,
-   "name": "Student Medical Document Submission",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=481981"
-  },
-  "33955": {
-   "cmid": 482314,
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "due": 1795977000,
-   "name": "Student Medical Document Submission",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482314"
-  },
   "33964": {
    "cmid": 482391,
    "course": "Database Management System",
@@ -588,6 +567,41 @@
    "due": 1796668200,
    "name": "Assignment 2",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562"
+  },
+  "34476": {
+   "cmid": 486118,
+   "course": "Database Management System",
+   "due": 1796135400,
+   "name": "DBMS LAB SECTION 2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486118"
+  },
+  "34539": {
+   "cmid": 486481,
+   "course": "Introduction to Information Technology",
+   "due": 1796315400,
+   "name": "Assignment-3",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481"
+  },
+  "34652": {
+   "cmid": 487477,
+   "course": "Digital Computer Organization",
+   "due": 1796754600,
+   "name": "assignment_dco_2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477"
+  },
+  "34685": {
+   "cmid": 488246,
+   "course": "Programming with Python",
+   "due": 1796301900,
+   "name": "LAB15",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488246"
+  },
+  "34693": {
+   "cmid": 488310,
+   "course": "Problem Solving and Computer Programming",
+   "due": 1796304600,
+   "name": "Lab assignment for Section-2 (P2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488310"
   }
  },
  "courses": {
@@ -597,17 +611,16 @@
   "29722": "English Proficiency and Aptitude Building",
   "29723": "Digital Computer Organization",
   "29724": "Introduction to Information Technology",
-  "29725": "Programming with Python",
-  "30208": "Student Medical Document Submission (SMDS - Fall 2026-2027)"
+  "29725": "Programming with Python"
  },
  "events": {
-  "155548": {
-   "course": "Programming with Python",
-   "due": 1796149800,
-   "instance": 479840,
-   "name": "Lab 11: Numpy is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=479840"
+  "151754": {
+   "course": "Computational Mathematics and Statistics",
+   "due": 1796461980,
+   "instance": 474391,
+   "name": "IA_Quiz closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=474391"
   },
   "156214": {
    "course": "Programming with Python",
@@ -617,62 +630,6 @@
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480635"
   },
-  "156382": {
-   "course": "Programming with Python",
-   "due": 1796128200,
-   "instance": 480902,
-   "name": "LAB 12(P1) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480902"
-  },
-  "156385": {
-   "course": "Programming with Python",
-   "due": 1796149800,
-   "instance": 480905,
-   "name": "Lab 13(p1) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480905"
-  },
-  "156387": {
-   "course": "Programming with Python",
-   "due": 1796214600,
-   "instance": 480906,
-   "name": "LAB 14(P1) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480906"
-  },
-  "156393": {
-   "course": "Programming with Python",
-   "due": 1796215200,
-   "instance": 480910,
-   "name": "LAB 11 (P2) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480910"
-  },
-  "156394": {
-   "course": "Programming with Python",
-   "due": 1796214600,
-   "instance": 480911,
-   "name": "LAB 12(P2) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480911"
-  },
-  "156395": {
-   "course": "Programming with Python",
-   "due": 1796149800,
-   "instance": 480912,
-   "name": "Lab 13(p2) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480912"
-  },
-  "156397": {
-   "course": "Programming with Python",
-   "due": 1796214600,
-   "instance": 480914,
-   "name": "LAB 14(P2) is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480914"
-  },
   "157514": {
    "course": "English Proficiency and Aptitude Building",
    "due": 1798392840,
@@ -680,6 +637,14 @@
    "name": "Pre Assessment Percentage closes",
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=466665"
+  },
+  "157646": {
+   "course": "English Proficiency and Aptitude Building",
+   "due": 1796560200,
+   "instance": 482139,
+   "name": "INTERNAL ASSESSMENT MCA QUANT closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482139"
   },
   "159744": {
    "course": "Digital Computer Organization",
@@ -696,12 +661,44 @@
    "name": "Assignment 2 is due",
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562"
+  },
+  "160176": {
+   "course": "English Proficiency and Aptitude Building",
+   "due": 1798461000,
+   "instance": 485418,
+   "name": "INTERNAL ASSESSMENT_MCA closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485418"
+  },
+  "161635": {
+   "course": "Digital Computer Organization",
+   "due": 1796730480,
+   "instance": 487377,
+   "name": "IA 1 closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
+  },
+  "161696": {
+   "course": "Digital Computer Organization",
+   "due": 1796754600,
+   "instance": 487477,
+   "name": "assignment_dco_2 is due",
+   "type": "assign",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477"
+  },
+  "162055": {
+   "course": "Digital Computer Organization",
+   "due": 1796717460,
+   "instance": 488371,
+   "name": "IA 2 closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488371"
   }
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-01-8",
-  "last_run": 1796413612.828162,
+  "digest_slot": "2026-12-05-8",
+  "last_run": 1796437868.850604,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -955,9 +952,12 @@
     6,
     24,
     72
+   ],
+   "34322": [
+    72
    ]
   },
-  "plan_date": "2026-12-01",
+  "plan_date": "2026-12-05",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -1189,181 +1189,6 @@
    "section": "Shivani Tripathi",
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=428580"
-  },
-  "429182": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Announcements",
-   "section": "General",
-   "type": "forum",
-   "url": "https://gulms.galgotiasuniversity.org/mod/forum/view.php?id=429182"
-  },
-  "429183": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "Department of Civil Engineering",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429183"
-  },
-  "429184": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "Department of Electrical Electronics & Communication Engineering",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429184"
-  },
-  "429185": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "Department of Mechanical Engineering",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429185"
-  },
-  "429186": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "Galgotias Polytechnic",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429186"
-  },
-  "429187": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Agriculture",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429187"
-  },
-  "429188": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Allied & Health Sciences",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429188"
-  },
-  "429189": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of forensic science",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429189"
-  },
-  "429190": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School Of Biological Sciences & Technology",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429190"
-  },
-  "429191": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School Of Biomedical Sciences",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429191"
-  },
-  "429192": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Business",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429192"
-  },
-  "429193": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Computer Application and Technology",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429193"
-  },
-  "429194": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Computer Science & Engineering",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429194"
-  },
-  "429195": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Design",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429195"
-  },
-  "429196": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Education",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429196"
-  },
-  "429197": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Finance & Commerce",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429197"
-  },
-  "429198": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Hospitality",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429198"
-  },
-  "429199": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Law",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429199"
-  },
-  "429200": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Liberal Education",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429200"
-  },
-  "429201": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Media & Communication Studies",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429201"
-  },
-  "429202": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Medical and Allied Sciences",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429202"
-  },
-  "429203": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Nursing",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429203"
-  },
-  "429204": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Language",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429204"
-  },
-  "429205": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Aviation, Logistic & Tourism Management",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429205"
-  },
-  "429206": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Artificial Intelligence",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429206"
   },
   "429368": {
    "course": "Digital Computer Organization",
@@ -2149,13 +1974,6 @@
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=447632"
   },
-  "447745": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission(MBA- Students Only)",
-   "section": "School of Business (MBA- Students Only)",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=447745"
-  },
   "448795": {
    "course": "Digital Computer Organization",
    "name": "DCO_Lecture_16",
@@ -2891,13 +2709,6 @@
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=468897"
   },
-  "470857": {
-   "course": "English Proficiency and Aptitude Building",
-   "name": "IA - 1",
-   "section": "Previous Year Debarred 2026-2027",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=470857"
-  },
   "471064": {
    "course": "Introduction to Information Technology",
    "name": "Lesson_plan",
@@ -3528,20 +3339,6 @@
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480914"
   },
-  "481980": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of basic science",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=481980"
-  },
-  "481981": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Aerospace and Defence Technology",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=481981"
-  },
   "481998": {
    "course": "English Proficiency and Aptitude Building",
    "name": "Module-1_MCA",
@@ -3555,13 +3352,6 @@
    "section": "General",
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482139"
-  },
-  "482314": {
-   "course": "Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "name": "Student Medical Document Submission",
-   "section": "School of Skill Sciences & Entrepreneurship",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482314"
   },
   "482343": {
    "course": "Digital Computer Organization",
@@ -3612,75 +3402,162 @@
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562"
   },
-  "484820": {
-   "course": "Computational Mathematics and Statistics",
-   "name": "Unit 4",
+  "485413": {
+   "course": "English Proficiency and Aptitude Building",
+   "name": "Test 1",
+   "section": "Module test 1",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485413"
+  },
+  "485418": {
+   "course": "English Proficiency and Aptitude Building",
+   "name": "INTERNAL ASSESSMENT_MCA",
+   "section": "Saroj Kumar_ Active Learning Space",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485418"
+  },
+  "485893": {
+   "course": "Programming with Python",
+   "name": "NumPy Introduction Arrays Ufuncs IO",
    "section": "Unit 4",
    "type": "resource",
-   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=484820"
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=485893"
+  },
+  "485899": {
+   "course": "Programming with Python",
+   "name": "Pandas Matplotlib",
+   "section": "Unit 4",
+   "type": "resource",
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=485899"
+  },
+  "485930": {
+   "course": "Programming with Python",
+   "name": "Scikit Learn ML Predictive Analysis",
+   "section": "Unit 4",
+   "type": "resource",
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=485930"
+  },
+  "485935": {
+   "course": "Introduction to Information Technology",
+   "name": "IA- 2 Section-1",
+   "section": "IA-1 for Sec-5",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
+  },
+  "486118": {
+   "course": "Database Management System",
+   "name": "DBMS LAB SECTION 2",
+   "section": "General",
+   "type": "assign",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486118"
+  },
+  "486481": {
+   "course": "Introduction to Information Technology",
+   "name": "Assignment-3",
+   "section": "IA-1 for Sec-5",
+   "type": "assign",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481"
+  },
+  "487377": {
+   "course": "Digital Computer Organization",
+   "name": "IA 1",
+   "section": "Geetanjali Pratap Verma",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
+  },
+  "487388": {
+   "course": "Problem Solving and Computer Programming",
+   "name": "Quz",
+   "section": "Dr Sudheer Kumar SIngh Section 4",
+   "type": "wooclap",
+   "url": "https://gulms.galgotiasuniversity.org/mod/wooclap/view.php?id=487388"
+  },
+  "487389": {
+   "course": "Problem Solving and Computer Programming",
+   "name": "Quiz",
+   "section": "Dr Sudheer Kumar SIngh Section 4",
+   "type": "wooflash",
+   "url": "https://gulms.galgotiasuniversity.org/mod/wooflash/view.php?id=487389"
+  },
+  "487477": {
+   "course": "Digital Computer Organization",
+   "name": "assignment_dco_2",
+   "section": "General",
+   "type": "assign",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477"
+  },
+  "488246": {
+   "course": "Programming with Python",
+   "name": "LAB15",
+   "section": "Section 2",
+   "type": "assign",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488246"
+  },
+  "488310": {
+   "course": "Problem Solving and Computer Programming",
+   "name": "Lab assignment for Section-2 (P2)",
+   "section": "Lab Question for Section-2 (P2)",
+   "type": "assign",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488310"
+  },
+  "488371": {
+   "course": "Digital Computer Organization",
+   "name": "IA 2",
+   "section": "Geetanjali Pratap Verma",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488371"
+  },
+  "488728": {
+   "course": "Computational Mathematics and Statistics",
+   "name": "Unit 4",
+   "section": "General",
+   "type": "folder",
+   "url": "https://gulms.galgotiasuniversity.org/mod/folder/view.php?id=488728"
+  },
+  "488729": {
+   "course": "Computational Mathematics and Statistics",
+   "name": "IA-2 (For Regular Students Only)",
+   "section": "General",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488729"
+  },
+  "488998": {
+   "course": "Introduction to Information Technology",
+   "name": "Lecture-32",
+   "section": "Unit-5",
+   "type": "resource",
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=488998"
+  },
+  "489005": {
+   "course": "Introduction to Information Technology",
+   "name": "Notes- on Computer Network",
+   "section": "Unit-5",
+   "type": "folder",
+   "url": "https://gulms.galgotiasuniversity.org/mod/folder/view.php?id=489005"
+  },
+  "489007": {
+   "course": "Introduction to Information Technology",
+   "name": "Internet Application",
+   "section": "Priya Pandey-Sec-1 and 5",
+   "type": "resource",
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=489007"
+  },
+  "489012": {
+   "course": "Introduction to Information Technology",
+   "name": "Notes on Computer Security",
+   "section": "Unit-5",
+   "type": "resource",
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=489012"
+  },
+  "489083": {
+   "course": "Digital Computer Organization",
+   "name": "DCO_lecture_memroy",
+   "section": "General",
+   "type": "resource",
+   "url": "https://gulms.galgotiasuniversity.org/mod/resource/view.php?id=489083"
   }
  },
  "notifications": {
-  "29997752": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30000180": {
-   "name": "Welcome to English Proficiency and Aptitude Building(O1PA102L)",
-   "url": "https://gulms.galgotiasuniversity.org/user/view.php?id=84111&amp;course=29722"
-  },
-  "30006348": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30011367": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30045042": {
-   "name": "Overdue: Assignment_dco",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=478565&action=view"
-  },
-  "30048655": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30056641": {
-   "name": "Overdue: Practical 1 - Introduction to data types in oracle.",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482391&action=view"
-  },
-  "30057292": {
-   "name": "Overdue: Practical 2 - Creating Entity - Relationship Diagram using case tools.",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482399&action=view"
-  },
-  "30057941": {
-   "name": "Overdue: Practical 3 - To implement Create, insert and Basic SQL SELECT statements.",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482402&action=view"
-  },
-  "30058591": {
-   "name": "Overdue: Practical 4 - To Manipulate data in the existing tables.",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482410&action=view"
-  },
-  "30070887": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30084276": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30089511": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30111012": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30121938": {
-   "name": "Overdue: Student Medical Document Submission",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=429193&action=view"
-  },
   "30165554": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3700,6 +3577,66 @@
   "30316543": {
    "name": "You have assignments due in 7 days",
    "url": ""
+  },
+  "30406521": {
+   "name": "Overdue: LAB 12(P1)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480902&action=view"
+  },
+  "30408094": {
+   "name": "Overdue: DBMS LAB SECTION 2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486118&action=view"
+  },
+  "30454303": {
+   "name": "Overdue: Lab 11: Numpy",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=479840&action=view"
+  },
+  "30460374": {
+   "name": "Overdue: Lab 13(p1)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480905&action=view"
+  },
+  "30461034": {
+   "name": "Overdue: Lab 13(p2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480912&action=view"
+  },
+  "30492839": {
+   "name": "Overdue: LAB 14(P1)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480906&action=view"
+  },
+  "30493524": {
+   "name": "Overdue: LAB 11 (P2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480910&action=view"
+  },
+  "30494216": {
+   "name": "Overdue: LAB 12(P2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480911&action=view"
+  },
+  "30495050": {
+   "name": "Overdue: LAB 14(P2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480914&action=view"
+  },
+  "30499082": {
+   "name": "Overdue: Assignment-3",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481&action=view"
+  },
+  "30590139": {
+   "name": "Welcome to Student Medical Document Submission (SMDS - Fall 2026-2027)",
+   "url": "https://gulms.galgotiasuniversity.org/user/view.php?id=84111&amp;course=30208"
+  },
+  "30634623": {
+   "name": "Overdue: LAB15",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488246&action=view"
+  },
+  "30635343": {
+   "name": "Overdue: Lab assignment for Section-2 (P2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488310&action=view"
+  },
+  "30636242": {
+   "name": "Overdue: Assignment for Lab( Section-2 (P2)",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488248&action=view"
+  },
+  "30643156": {
+   "name": "Overdue: Assignment-3",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481&action=view"
   }
  },
  "quizzes": {
@@ -3929,26 +3866,17 @@
   }
  },
  "subs": {
-  "27408": "new",
   "28535": "new",
   "31270": "new",
-  "33235": "new",
-  "33280": "new",
-  "33440": "new",
-  "33623": "new",
-  "33624": "new",
   "33625": "new",
   "33628": "new",
   "33629": "new",
-  "33630": "new",
   "33631": "new",
-  "33891": "new",
-  "33955": "new",
-  "33964": "new",
-  "33966": "new",
-  "33967": "new",
-  "33969": "new",
   "34320": "new",
-  "34322": "new"
+  "34322": "new",
+  "34539": "new",
+  "34652": "new",
+  "34685": "new",
+  "34693": "new"
  }
 }
