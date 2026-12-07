@@ -621,6 +621,22 @@
   "29725": "Programming with Python"
  },
  "events": {
+  "143886": {
+   "course": "English Proficiency and Aptitude Building",
+   "due": 1796721000,
+   "instance": 459922,
+   "name": "Module Test - 1 closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=459922"
+  },
+  "151754": {
+   "course": "Computational Mathematics and Statistics",
+   "due": 1796664600,
+   "instance": 474391,
+   "name": "IA_Quiz closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=474391"
+  },
   "156214": {
    "course": "Programming with Python",
    "due": 1798288800,
@@ -704,8 +720,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-07-8",
-  "last_run": 1796611214.956622,
+  "digest_slot": "2026-12-07-19",
+  "last_run": 1796651350.6914525,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -964,6 +980,7 @@
     72
    ],
    "34322": [
+    6,
     24,
     72
    ],
@@ -1020,7 +1037,9 @@
     "open",
     "closing"
    ],
-   "38994": [],
+   "38994": [
+    "closing"
+   ],
    "39592": [
     "closing"
    ],
@@ -1035,8 +1054,12 @@
    "40394": [],
    "40396": [],
    "40560": [],
-   "40892": [],
-   "41028": [],
+   "40892": [
+    "closing"
+   ],
+   "41028": [
+    "closing"
+   ],
    "41136": [
     "closing"
    ]
@@ -3601,14 +3624,6 @@
   }
  },
  "notifications": {
-  "30165554": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "30176425": {
-   "name": "Overdue: Lab_Assignment_P1&P2",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=478091&action=view"
-  },
   "30264253": {
    "name": "Overdue: Student Medical Document Submission",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=481981&action=view"
@@ -3680,6 +3695,14 @@
   "30643156": {
    "name": "Overdue: Assignment-3",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481&action=view"
+  },
+  "30994055": {
+   "name": "Overdue: Assignment-3",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481&action=view"
+  },
+  "31026353": {
+   "name": "Overdue: Assignment 2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484531&action=view"
   }
  },
  "quizzes": {
@@ -3732,7 +3755,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=459734"
   },
   "36291": {
-   "close": 1791450600,
+   "close": 1796721000,
    "course": "English Proficiency and Aptitude Building",
    "limit": 1800,
    "name": "Module Test - 1",
@@ -3812,7 +3835,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=473142"
   },
   "38218": {
-   "close": 1796461980,
+   "close": 1796664600,
    "course": "Computational Mathematics and Statistics",
    "limit": 1200,
    "name": "IA_Quiz",
