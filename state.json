@@ -637,14 +637,6 @@
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=466665"
   },
-  "157646": {
-   "course": "English Proficiency and Aptitude Building",
-   "due": 1796560200,
-   "instance": 482139,
-   "name": "INTERNAL ASSESSMENT MCA QUANT closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482139"
-  },
   "159744": {
    "course": "Digital Computer Organization",
    "due": 1796754540,
@@ -712,8 +704,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-06-17",
-  "last_run": 1796589737.9571366,
+  "digest_slot": "2026-12-07-8",
+  "last_run": 1796611214.956622,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -972,6 +964,7 @@
     72
    ],
    "34322": [
+    24,
     72
    ],
    "34539": [
@@ -983,7 +976,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-06",
+  "plan_date": "2026-12-07",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3923,8 +3916,6 @@
   "34322": "new",
   "34539": "new",
   "34652": "new",
-  "34685": "new",
-  "34693": "new",
   "34882": "new"
  }
 }
