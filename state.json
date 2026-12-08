@@ -629,14 +629,6 @@
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=459922"
   },
-  "151754": {
-   "course": "Computational Mathematics and Statistics",
-   "due": 1796664600,
-   "instance": 474391,
-   "name": "IA_Quiz closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=474391"
-  },
   "156214": {
    "course": "Programming with Python",
    "due": 1798288800,
@@ -677,14 +669,6 @@
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485418"
   },
-  "160991": {
-   "course": "Introduction to Information Technology",
-   "due": 1796574600,
-   "instance": 486481,
-   "name": "Assignment-3 is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481"
-  },
   "161635": {
    "course": "Digital Computer Organization",
    "due": 1796730480,
@@ -720,8 +704,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-07-19",
-  "last_run": 1796651350.6914525,
+  "digest_slot": "2026-12-08-9",
+  "last_run": 1796701101.4780736,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -977,6 +961,7 @@
     72
    ],
    "34320": [
+    24,
     72
    ],
    "34322": [
@@ -990,10 +975,11 @@
     72
    ],
    "34652": [
+    24,
     72
    ]
   },
-  "plan_date": "2026-12-07",
+  "plan_date": "2026-12-08",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3624,10 +3610,6 @@
   }
  },
  "notifications": {
-  "30264253": {
-   "name": "Overdue: Student Medical Document Submission",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=481981&action=view"
-  },
   "30310568": {
    "name": "Overdue: Student Medical Document Submission",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482314&action=view"
@@ -3703,6 +3685,10 @@
   "31026353": {
    "name": "Overdue: Assignment 2",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484531&action=view"
+  },
+  "31049101": {
+   "name": "Overdue: Assignment 2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562&action=view"
   }
  },
  "quizzes": {
