@@ -629,14 +629,6 @@
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480635"
   },
-  "157507": {
-   "course": "English Proficiency and Aptitude Building",
-   "due": 1796754540,
-   "instance": 481998,
-   "name": "Module-1_MCA closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=481998"
-  },
   "157514": {
    "course": "English Proficiency and Aptitude Building",
    "due": 1798392840,
@@ -652,14 +644,6 @@
    "name": "Assignment 2 is due",
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484535"
-  },
-  "159757": {
-   "course": "Digital Computer Organization",
-   "due": 1796668200,
-   "instance": 484562,
-   "name": "Assignment 2 is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562"
   },
   "160176": {
    "course": "English Proficiency and Aptitude Building",
@@ -688,8 +672,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-08-21",
-  "last_run": 1796744412.915238,
+  "digest_slot": "2026-12-09-7",
+  "last_run": 1796781389.7956371,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -965,7 +949,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-08",
+  "plan_date": "2026-12-09",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3604,10 +3588,6 @@
   }
  },
  "notifications": {
-  "30310568": {
-   "name": "Overdue: Student Medical Document Submission",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=482314&action=view"
-  },
   "30316543": {
    "name": "You have assignments due in 7 days",
    "url": ""
@@ -3683,6 +3663,10 @@
   "31049101": {
    "name": "Overdue: Assignment 2",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562&action=view"
+  },
+  "31139337": {
+   "name": "Overdue: Assignment 2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484535&action=view"
   }
  },
  "quizzes": {
