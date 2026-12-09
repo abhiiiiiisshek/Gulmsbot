@@ -621,6 +621,14 @@
   "29725": "Programming with Python"
  },
  "events": {
+  "151754": {
+   "course": "Computational Mathematics and Statistics",
+   "due": 1796837400,
+   "instance": 474391,
+   "name": "IA_Quiz closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=474391"
+  },
   "156214": {
    "course": "Programming with Python",
    "due": 1798288800,
@@ -653,6 +661,14 @@
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485418"
   },
+  "161635": {
+   "course": "Digital Computer Organization",
+   "due": 1797335280,
+   "instance": 487377,
+   "name": "IA 1 closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
+  },
   "161696": {
    "course": "Digital Computer Organization",
    "due": 1796754600,
@@ -660,6 +676,14 @@
    "name": "assignment_dco_2 is due",
    "type": "assign",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477"
+  },
+  "162055": {
+   "course": "Digital Computer Organization",
+   "due": 1797322260,
+   "instance": 488371,
+   "name": "IA 2 closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488371"
   },
   "163465": {
    "course": "Database Management System",
@@ -672,8 +696,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-09-7",
-  "last_run": 1796781389.7956371,
+  "digest_slot": "2026-12-09-20",
+  "last_run": 1796828635.8891933,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -946,6 +970,9 @@
    "34652": [
     6,
     24,
+    72
+   ],
+   "34882": [
     72
    ]
   },
@@ -3799,7 +3826,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=473142"
   },
   "38218": {
-   "close": 1796664600,
+   "close": 1796837400,
    "course": "Computational Mathematics and Statistics",
    "limit": 1200,
    "name": "IA_Quiz",
@@ -3871,7 +3898,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
   },
   "40892": {
-   "close": 1796730480,
+   "close": 1797335280,
    "course": "Digital Computer Organization",
    "limit": 0,
    "name": "IA 1",
@@ -3879,7 +3906,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
   },
   "41028": {
-   "close": 1796717460,
+   "close": 1797322260,
    "course": "Digital Computer Organization",
    "limit": 0,
    "name": "IA 2",
@@ -3887,7 +3914,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488371"
   },
   "41136": {
-   "close": 1796747400,
+   "close": 1796923800,
    "course": "Computational Mathematics and Statistics",
    "limit": 2400,
    "name": "IA-2 (For Regular Students Only)",
