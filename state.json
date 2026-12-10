@@ -621,14 +621,6 @@
   "29725": "Programming with Python"
  },
  "events": {
-  "151754": {
-   "course": "Computational Mathematics and Statistics",
-   "due": 1796837400,
-   "instance": 474391,
-   "name": "IA_Quiz closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=474391"
-  },
   "156214": {
    "course": "Programming with Python",
    "due": 1798288800,
@@ -645,14 +637,6 @@
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=466665"
   },
-  "159744": {
-   "course": "Digital Computer Organization",
-   "due": 1796754540,
-   "instance": 484535,
-   "name": "Assignment 2 is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484535"
-  },
   "160176": {
    "course": "English Proficiency and Aptitude Building",
    "due": 1798461000,
@@ -668,14 +652,6 @@
    "name": "IA 1 closes",
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
-  },
-  "161696": {
-   "course": "Digital Computer Organization",
-   "due": 1796754600,
-   "instance": 487477,
-   "name": "assignment_dco_2 is due",
-   "type": "assign",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477"
   },
   "162055": {
    "course": "Digital Computer Organization",
@@ -696,8 +672,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-09-20",
-  "last_run": 1796828635.8891933,
+  "digest_slot": "2026-12-10-11",
+  "last_run": 1796881722.110706,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -976,7 +952,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-09",
+  "plan_date": "2026-12-10",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3615,10 +3591,6 @@
   }
  },
  "notifications": {
-  "30316543": {
-   "name": "You have assignments due in 7 days",
-   "url": ""
-  },
   "30406521": {
    "name": "Overdue: LAB 12(P1)",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480902&action=view"
@@ -3694,6 +3666,10 @@
   "31139337": {
    "name": "Overdue: Assignment 2",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484535&action=view"
+  },
+  "31195079": {
+   "name": "Overdue: assignment_dco_2",
+   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477&action=view"
   }
  },
  "quizzes": {
@@ -3936,7 +3912,6 @@
   "33585": "new",
   "34320": "new",
   "34322": "new",
-  "34539": "new",
   "34652": "new",
   "34882": "new"
  }
