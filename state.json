@@ -673,7 +673,7 @@
  "grades": {},
  "meta": {
   "digest_slot": "2026-12-10-11",
-  "last_run": 1796881722.110706,
+  "last_run": 1796943987.6052442,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -3722,10 +3722,10 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=459734"
   },
   "36291": {
-   "close": 1796721000,
+   "close": 1796980200,
    "course": "English Proficiency and Aptitude Building",
    "limit": 1800,
-   "name": "Module Test - 1",
+   "name": "Module Test - 1 (section 3)",
    "open": 1791439800,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=459922"
   },
@@ -3818,7 +3818,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=477396"
   },
   "38994": {
-   "close": 1796721000,
+   "close": 1796980200,
    "course": "English Proficiency and Aptitude Building",
    "limit": 1800,
    "name": "Module Test - 1 (section - 6)",
