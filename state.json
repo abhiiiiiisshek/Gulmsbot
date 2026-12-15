@@ -644,28 +644,12 @@
    "name": "INTERNAL ASSESSMENT_MCA closes",
    "type": "quiz",
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485418"
-  },
-  "161635": {
-   "course": "Digital Computer Organization",
-   "due": 1797335280,
-   "instance": 487377,
-   "name": "IA 1 closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
-  },
-  "162055": {
-   "course": "Digital Computer Organization",
-   "due": 1797322260,
-   "instance": 488371,
-   "name": "IA 2 closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=488371"
   }
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-14-7",
-  "last_run": 1797270032.4152243,
+  "digest_slot": "2026-12-15-19",
+  "last_run": 1797343760.2962062,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -945,7 +929,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-14",
+  "plan_date": "2026-12-15",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3591,18 +3575,6 @@
   }
  },
  "notifications": {
-  "30461034": {
-   "name": "Overdue: Lab 13(p2)",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480912&action=view"
-  },
-  "30492839": {
-   "name": "Overdue: LAB 14(P1)",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480906&action=view"
-  },
-  "30493524": {
-   "name": "Overdue: LAB 11 (P2)",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480910&action=view"
-  },
   "30494216": {
    "name": "Overdue: LAB 12(P2)",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=480911&action=view"
@@ -3668,6 +3640,18 @@
    "url": ""
   },
   "31280545": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31282181": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31285977": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31286467": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
