@@ -648,8 +648,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-16-12",
-  "last_run": 1797466777.183764,
+  "digest_slot": "2026-12-17-11",
+  "last_run": 1797488017.7072752,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -929,7 +929,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-16",
+  "plan_date": "2026-12-17",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3575,26 +3575,6 @@
   }
  },
  "notifications": {
-  "30499082": {
-   "name": "Overdue: Assignment-3",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481&action=view"
-  },
-  "30590139": {
-   "name": "Welcome to Student Medical Document Submission (SMDS - Fall 2026-2027)",
-   "url": "https://gulms.galgotiasuniversity.org/user/view.php?id=84111&amp;course=30208"
-  },
-  "30634623": {
-   "name": "Overdue: LAB15",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488246&action=view"
-  },
-  "30635343": {
-   "name": "Overdue: Lab assignment for Section-2 (P2)",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488310&action=view"
-  },
-  "30636242": {
-   "name": "Overdue: Assignment for Lab( Section-2 (P2)",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=488248&action=view"
-  },
   "30643156": {
    "name": "Overdue: Assignment-3",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=486481&action=view"
@@ -3652,6 +3632,26 @@
    "url": ""
   },
   "31295487": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31297580": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31303540": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31305455": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31305705": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31306863": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
