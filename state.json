@@ -648,8 +648,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-17-18",
-  "last_run": 1797548003.4426475,
+  "digest_slot": "2026-12-18-7",
+  "last_run": 1797560949.3905663,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -929,7 +929,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-17",
+  "plan_date": "2026-12-18",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3575,18 +3575,6 @@
   }
  },
  "notifications": {
-  "31026353": {
-   "name": "Overdue: Assignment 2",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484531&action=view"
-  },
-  "31049101": {
-   "name": "Overdue: Assignment 2",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484562&action=view"
-  },
-  "31139337": {
-   "name": "Overdue: Assignment 2",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=484535&action=view"
-  },
   "31195079": {
    "name": "Overdue: assignment_dco_2",
    "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477&action=view"
@@ -3652,6 +3640,18 @@
    "url": ""
   },
   "31309075": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31313856": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31315590": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31320037": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
