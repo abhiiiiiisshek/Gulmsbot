@@ -648,8 +648,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-18-7",
-  "last_run": 1797560949.3905663,
+  "digest_slot": "2026-12-18-15",
+  "last_run": 1797587427.617774,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -3575,14 +3575,6 @@
   }
  },
  "notifications": {
-  "31195079": {
-   "name": "Overdue: assignment_dco_2",
-   "url": "https://gulms.galgotiasuniversity.org/mod/assign/view.php?id=487477&action=view"
-  },
-  "31272680": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "31276934": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3652,6 +3644,14 @@
    "url": ""
   },
   "31320037": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31320196": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31321560": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
