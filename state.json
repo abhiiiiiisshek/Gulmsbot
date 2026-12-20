@@ -649,7 +649,7 @@
  "grades": {},
  "meta": {
   "digest_slot": "2026-12-20-19",
-  "last_run": 1797773528.111059,
+  "last_run": 1797791753.0064175,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -977,10 +977,6 @@
     "closing"
    ],
    "39592": [
-    "closing"
-   ],
-   "39648": [
-    "open",
     "closing"
    ],
    "39697": [
@@ -3816,14 +3812,6 @@
    "name": "Module-1_MCA",
    "open": 1789621200,
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=481998"
-  },
-  "39648": {
-   "close": 1796560200,
-   "course": "English Proficiency and Aptitude Building",
-   "limit": 4800,
-   "name": "INTERNAL ASSESSMENT MCA QUANT",
-   "open": 1796282400,
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482139"
   },
   "39697": {
    "close": 1795874400,
