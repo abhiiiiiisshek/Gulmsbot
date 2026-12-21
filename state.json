@@ -665,7 +665,7 @@
  "grades": {},
  "meta": {
   "digest_slot": "2026-12-21-14",
-  "last_run": 1797844580.146775,
+  "last_run": 1797880387.8799593,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -3855,7 +3855,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
   },
   "40892": {
-   "close": 1797845640,
+   "close": 1797859080,
    "course": "Digital Computer Organization",
    "limit": 0,
    "name": "IA 1",
@@ -3863,7 +3863,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=487377"
   },
   "41028": {
-   "close": 1797845520,
+   "close": 1797859380,
    "course": "Digital Computer Organization",
    "limit": 0,
    "name": "IA 2",
