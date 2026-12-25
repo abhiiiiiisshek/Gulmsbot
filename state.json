@@ -648,8 +648,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-25-11",
-  "last_run": 1798179972.0702887,
+  "digest_slot": "2026-12-25-20",
+  "last_run": 1798210395.0526683,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -861,6 +861,7 @@
     72
    ],
    "33585": [
+    24,
     72
    ],
    "33623": [
@@ -3567,14 +3568,6 @@
   }
  },
  "notifications": {
-  "31339458": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31340724": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "31341713": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3644,6 +3637,14 @@
    "url": ""
   },
   "31373094": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31373626": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31373885": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
