@@ -648,8 +648,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-26-12",
-  "last_run": 1798270048.6104875,
+  "digest_slot": "2026-12-26-20",
+  "last_run": 1798297091.8263574,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -3579,14 +3579,6 @@
   }
  },
  "notifications": {
-  "31355571": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31357980": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "31361466": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3656,6 +3648,14 @@
    "url": ""
   },
   "31380245": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31381412": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31381465": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
@@ -3806,7 +3806,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=477396"
   },
   "38994": {
-   "close": 1797066600,
+   "close": 1798708200,
    "course": "English Proficiency and Aptitude Building",
    "limit": 1800,
    "name": "Module Test - 1 (section - 6)",
@@ -3830,7 +3830,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=482343"
   },
   "39800": {
-   "close": 1798267200,
+   "close": 1798281000,
    "course": "English Proficiency and Aptitude Building",
    "limit": 4200,
    "name": "PAPER 1_26th_Dec_Slot-1",
