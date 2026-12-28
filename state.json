@@ -621,14 +621,6 @@
   "29725": "Programming with Python"
  },
  "events": {
-  "157514": {
-   "course": "English Proficiency and Aptitude Building",
-   "due": 1798392840,
-   "instance": 466665,
-   "name": "Pre Assessment Percentage closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=466665"
-  },
   "160176": {
    "course": "English Proficiency and Aptitude Building",
    "due": 1798461000,
@@ -640,8 +632,8 @@
  },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-27-19",
-  "last_run": 1798412256.538249,
+  "digest_slot": "2026-12-28-8",
+  "last_run": 1798426567.3169184,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -926,7 +918,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-27",
+  "plan_date": "2026-12-28",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3565,18 +3557,6 @@
   }
  },
  "notifications": {
-  "31367474": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31367809": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31369608": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "31371074": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3642,6 +3622,18 @@
    "url": ""
   },
   "31385618": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31386769": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31387953": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31388436": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
