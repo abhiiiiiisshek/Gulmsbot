@@ -620,11 +620,20 @@
   "29724": "Introduction to Information Technology",
   "29725": "Programming with Python"
  },
- "events": {},
+ "events": {
+  "167031": {
+   "course": "English Proficiency and Aptitude Building",
+   "due": 1798629000,
+   "instance": 486431,
+   "name": "Debarred (O1PA102L) ETE closes",
+   "type": "quiz",
+   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=486431"
+  }
+ },
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-30-7",
-  "last_run": 1798595923.5919108,
+  "digest_slot": "2026-12-30-15",
+  "last_run": 1798623159.954769,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -3559,14 +3568,6 @@
   }
  },
  "notifications": {
-  "31380245": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31381412": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "31381465": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3636,6 +3637,14 @@
    "url": ""
   },
   "31402114": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31402302": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31403075": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
@@ -3834,7 +3843,7 @@
    "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=485935"
   },
   "40665": {
-   "close": 1798531800,
+   "close": 1798629000,
    "course": "English Proficiency and Aptitude Building",
    "limit": 4200,
    "name": "Debarred (O1PA102L) ETE",
