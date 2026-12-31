@@ -620,20 +620,11 @@
   "29724": "Introduction to Information Technology",
   "29725": "Programming with Python"
  },
- "events": {
-  "167031": {
-   "course": "English Proficiency and Aptitude Building",
-   "due": 1798629000,
-   "instance": 486431,
-   "name": "Debarred (O1PA102L) ETE closes",
-   "type": "quiz",
-   "url": "https://gulms.galgotiasuniversity.org/mod/quiz/view.php?id=486431"
-  }
- },
+ "events": {},
  "grades": {},
  "meta": {
-  "digest_slot": "2026-12-30-15",
-  "last_run": 1798674365.4617195,
+  "digest_slot": "2026-12-31-12",
+  "last_run": 1798699759.5112207,
   "log_grades": [],
   "log_submitted": [],
   "nag": {
@@ -918,7 +909,7 @@
     72
    ]
   },
-  "plan_date": "2026-12-30",
+  "plan_date": "2026-12-31",
   "quiz": {
    "32268": [],
    "33241": [],
@@ -3568,22 +3559,6 @@
   }
  },
  "notifications": {
-  "31381465": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31383055": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31383694": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
-  "31384009": {
-   "name": "New sign in to your ActiLearn account",
-   "url": ""
-  },
   "31384510": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
@@ -3645,6 +3620,22 @@
    "url": ""
   },
   "31403075": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31403188": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31404115": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31404218": {
+   "name": "New sign in to your ActiLearn account",
+   "url": ""
+  },
+  "31404486": {
    "name": "New sign in to your ActiLearn account",
    "url": ""
   }
